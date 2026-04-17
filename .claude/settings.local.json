@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m venv .venv)",
+      "Bash(/c/app_caminhos/backend/.venv/Scripts/python.exe -m pip install --disable-pip-version-check --quiet -r /c/app_caminhos/backend/requirements.txt)",
+      "Bash(/c/app_caminhos/backend/.venv/Scripts/python.exe -m pip install --disable-pip-version-check -r /c/app_caminhos/backend/requirements.txt)",
+      "Bash(PYTHONPATH=. .venv/Scripts/python.exe -m pytest tests/ -v)",
+      "Bash(PYTHONPATH=. .venv/Scripts/python.exe -m pytest tests/ -v --no-header)",
+      "Bash(PYTHONPATH=. .venv/Scripts/python.exe -c \"from app.forms import FORMS; [print\\(t, f.titulo, ''q='', sum\\(len\\(s.questoes\\) for s in f.secoes\\)\\) for t,f in FORMS.items\\(\\)]\")",
+      "Bash(PYTHONPATH=. .venv/Scripts/python.exe -c \":*)",
+      "Bash(PYTHONPATH=. .venv/Scripts/python.exe -m pytest tests/test_completude.py -v)",
+      "Bash(npm --version)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(ls tailwind* postcss*)",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm run:*)",
+      "Bash(.venv/Scripts/python.exe -c \"import bcrypt; print\\(bcrypt.__version__\\)\")",
+      "Bash(PYTHONPATH=. .venv/Scripts/python.exe -m pytest tests/ -q)"
+    ]
+  }
+}

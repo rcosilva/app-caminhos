@@ -1,0 +1,764 @@
+                               FICHA CADASTRAL E QUESTIONÁRIO
+                                       AMOSTRAL DOS ADULTOS
+
+                                                                                                   Número (não preencher) |___|___|___|___|
+                                                                                              Tipo de instrumento (não preencher) |___|___|
+
+PREENCHER APÓS A ENTREVISTA:
+
+Data: |___|___||___|___| 2026
+
+Entrevistador: |___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+Supervisor: |___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+Facilitador: |___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+Informante: 1. [ ] O próprio 2. [ ] Amigo(a) 3. [ ] Familiar 4. [ ] Companheiro(a) 5. [ ] Outro. Quem? ______________
+
+Dia da semana: 1. [ ] Domingo 2. [ ] Segunda 3. [ ] Terça 4. [ ] Quarta 5. [ ] Quinta 6. [ ] Sexta 7. [ ] Sábado
+
+Turno: 1. [ ] Manhã                                      2. [ ] Tarde                          3. [ ] Noite
+
+O entrevistado:
+1. [ ] Respondeu a ficha cadastral
+2. [ ] Não respondeu a ficha cadastral, pois estava desorientado (álcool, drogas, saúde mental)
+3. [ ] Não respondeu a ficha cadastral, pois estava dormindo
+4. [ ] Não respondeu a ficha cadastral, pois apresentava comportamento agressivo e/ou hostil ao entrevistador
+5. [ ] Negou-se a responder a ficha cadastral, pois não quis participar da pesquisa
+
+I ­ LOCAL DA ENTREVISTA
+
+Bairro: |___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+Região OP: |___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+Rua/Praça/Ponto de Referência/Instituição: |___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+Nº |___|___|___|___|
+
+II ­ IDENTIFICAÇÃO DO ENTREVISTADO
+
+Nome/Nome Social (sem abreviações):
+
+|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+Apelido: |___|___|___|___|___|___|___|___|___|___|___|   Data de nascimento: ____/____/_______ Idade: |___|___|
+
+Nome da mãe (sem abreviações): |___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|___|
+
+III ­ COR/RAÇA                                           IV ­ GÊNERO
+Em relação à cor/raça, como você se identifica? (LER AS
+OPÇÕES)                                                  Em relação ao gênero, como você se identifica? (LER AS
+1. [ ] Branco(a)                                         OPÇÕES)
+2. [ ] Preto(a)                                          1. [ ] Homem
+3. [ ] Pardo(a)                                          2. [ ] Homem trans
+4. [ ] Amarelo(a)                                        3. [ ] Mulher
+5. [ ] Indígena                                          4. [ ] Mulher trans
+6. [ ] Não identificado/Não respondeu                    5. [ ] Não-binário
+                                                         6. [ ] Travesti
+                                                         7. [ ] Não identificado/Não respondeu
+
+                                                                                                                       1
+           COMEÇAR O QUESTIONÁRIO AMOSTRAL A PARTIR DAQUI
+
+1. Onde nasceu? (NÃO LER AS OPÇÕES)                         5. Qual série/ano você está estudando ou estudou? (NÃO
+1. [ ] POA
+2. [ ] Região Metropolitana                                     LER AS OPÇÕES E MARCAR APENAS UMA
+3. [ ] Interior do estado
+4. [ ] Outro estado. Qual? ___________________                  ALTERNATIVA)
+5. [ ] Outro país. Qual? _____________________              1. [ ] 1º Ano/Série do Ensino Fundamental/Primeiro Grau
+                                                            2. [ ] 2º Ano/Série do Ensino Fundamental/Primeiro Grau
+2. Há quanto tempo você vive em Porto Alegre?               3. [ ] 3º Ano/Série do Ensino Fundamental/Primeiro Grau
+    |___|___| em ano(s) |___|___| mês(es)                   4. [ ] 4º Ano/Série do Ensino Fundamental/Primeiro Grau
+                                                            5. [ ] 5º Ano/Série do Ensino Fundamental/Primeiro Grau
+2a. Onde morava antes de vir a Porto Alegre? (NÃO LER AS    6. [ ] 6º Ano/Série do Ensino Fundamental/Primeiro Grau
+OPÇÕES)                                                     7. [ ] 7º Ano/Série do Ensino Fundamental/Primeiro Grau
+1. [ ] Região Metropolitana                                 8. [ ] 8º Ano/Série do Ensino Fundamental/Primeiro Grau
+2. [ ] Interior do estado
+3. [ ] Outro estado. Qual? ___________________              8a. Completou o primeiro grau? 1. [ ] Sim 2. [ ] Não
+4. [ ] Outro país. Qual? ___________________                9. [ ] 9º Ano/Série do Ensino Fundamental/Primeiro Grau
+99. [ ] Não se aplica                                       10. [ ] 1º Ano do Ensino Médio/Segundo Grau
+                                                            11. [ ] 2º Ano do Ensino Médio/Segundo Grau
+3. Vou listar alguns documentos, me diga, por favor, quais  12. [ ] 3º Ano do Ensino Médio/Segundo Grau
+    você tem ou já fez: (LER AS OPÇÕES)                     13. [ ] Faculdade/Universidade, mas não me formei
+
+                                                            14. [ ] Faculdade/Universidade concluída
+                                                            15. [ ] Nunca Estudei
+
+                                                            16. [ ] Não lembro/Não Sei
+
+Documento                             1. Sim  2. Não        6. Você consegue:
+
+a) Carteira de Identidade Nacional                          6a. Ler avisos simples e mensagens: (NÃO LER AS OPÇÕES)
+(CIN)                                                       1. [ ] Sim, sem dificuldade
+b) CPF                                                      2. [ ] Sim, com dificuldade
+                                                            3. [ ] Não consigo
+
+c) Carteira de Trabalho                                     6b. Preencher ficha simples: (NÃO LER AS OPÇÕES)
+                                                            1. [ ] Sim, sem dificuldade
+d) Título de Eleitor                                        2. [ ] Sim, com dificuldade
+                                                            3. [ ] Não consigo
+e) Certidão de Nascimento
+
+f) Certidão de Casamento ou de União                        7. Há quanto tempo você está na rua?
+Estável
+g) CNH (Carteira de Motorista)                              |___|___| em ano(s)            |___|___|  mês(es)
+
+                                                            |___|___| semana(s)
+
+h) Cartão SUS
+
+i) Cadastro Único (NIS)                                     8. Em que tipo de local você dorme com mais frequência?
+                                                                (NÃO LER AS OPÇÕES E MARCAR COM X O 1º E
+4. Você está estudando atualmente?                              2º LUGAR)
+1. [ ] Sim
+2. [ ] Não                                                  Local                                     1º 2º
+
+                                                            1) Praças/Parques
+
+                                                            2) Pontes/Viadutos
+
+                                                            3) Casas e prédios abandonados/Mocós
+
+                                                            4) Calçadas/Marquises/Abas
+
+                                                            5) Hotéis/Pensão/Pousada
+
+                                                            6) Albergue
+
+                                                            7) Abrigo
+
+                                                            8) Em minha casa
+
+                                                            9) Na casa de parentes/amigos
+
+                                                            10) Ocupações
+
+                                                            11) Outro local. Qual?
+                                                            _______________________________
+
+                                                                                                              2
+9. Onde você passa mais tempo quando está acordado?        11. Onde normalmente realiza a sua higiene pessoal (lavar-
+    (NÃO LER AS OPÇÕES E MARCAR O 1º E 2º                      se/tomar banho) e faz xixi e cocô? (NÃO LER AS
+    LUGARES)                                                   OPÇÕES E MARCAR ATÉ TRÊS)
+
+Local                                      1º 2º           1. [ ] Banheiro público
+                                                           2. [ ] Rio/córregos/arroios
+1) Praças/Parques                                          3. [ ] Lugares públicos (ruas, praças, calçadas)
+2) Pontes/Viadutos                                         4. [ ] Casa (onde moro) ou na casa de parentes/amigos
+3) Beira do rio                                            5. [ ] Albergue
+4) Sinaleira                                               6. [ ] Abrigos
+5) Estacionamento                                          7. [ ] Centro POP
+6) Rodoviária                                              8. [ ] EPA (EMEF Porto Alegre) ou outras escolas
+7) Terminal de ônibus                                      9. [ ] Estabelecimentos comerciais
+8) Calçadas/Marquises/Abas                                 10. [ ] Banho solidário
+9) Em frente a comércio                                    11. [ ] Não toma banho
+(Supermercados/Lojas/Restaurantes)                         12. [ ] Outro. Qual? ________________________
+10) Pelas ruas/perambulando/trabalhando
+11) Centro POP                                             12. Quais dessas instituições/serviços você costuma
+12) Rede de Atendimento (CRAS/CREAS)
+13) Tele-centros/Lan House                                 procurar/usar com frequência? (LER AS OPÇÕES E
+14) CAPS AD
+15) Sanatório                                              MARCAR COM X)
+16) EPA (EMEF Porto Alegre) ou outras
+escolas                                                    Serviços/Instituições               1. Sim 2. Não
+17) Serviço de Convivência e
+Fortalecimento de Vínculos (Ilê Mulher)                    1) Instituições religiosas
+18) Ocupações                                              2) Abrigos
+                                                           3) Albergues
+
+                                                           4) Centro POP
+
+                                                           5) Restaurante Popular (Bandejão)
+
+19) Rede de Acolhimento (Abrigos/Casas de                  6) Consultório na Rua
+passagem)
+                                                           7) Unidade Básica de Saúde (UBS)
+
+20) Outro local. Especifique:                              8) Unidade de Pronto Atendimento
+__________________________                                 (UPA)
+
+10. Onde você faz a refeição mais importante do dia? (NÃO  9) Ação Rua (SEAS, Serviço de
+    LER AS OPÇÕES E MARCAR O 1º E O 2º LUGAR)              Abordagem)
+
+                                                           10) CAPS
+
+Opcões                                     1º 2º           11) Rede de Atendimento
+                                                           (CRAS/CREAS)
+1) Igreja/Instituição Religiosa
+2) Abrigo                                                  12) Sopão da Getúlio
+3) Albergue
+4) Restaurante Popular (Bandejão)                          13) Defensoria Pública
+5) Compra com seu próprio dinheiro
+6) Na rua, quando ganha das pessoas                        14) Cozinha Solidária/Comunitárias
+7) Sopão da Getúlio ou marmitas e lanches
+distribuídos por entidades                                 15) EPA (EMEF Porto Alegre) ou
+8) Centro POP                                              outras escolas
+9) EPA (EMEF Porto Alegre) ou outras
+escolas                                                    16) Outro local. Qual? ______________________________
+10) Na rua, em troca de trabalho
+11) Doação de restaurantes/bares
+12) Macaquinho (Sacola pendurada com
+comida)
+
+13) Cozinha Solidária/Comunitária
+
+14) Na minha casa ou na casa de
+parentes/amigos
+
+15) Outro local. Qual? ___________________________
+
+                                                                                               3
+13. Qual a maior dificuldade para frequentar albergues ou     18. Você sai do seu bairro para realizar essa atividade?
+    abrigos? (NÃO LER AS OPÇÕES E MARCAR ATÉ
+    TRÊS)                                                     1. [ ] Sim                      2. [ ] Não
+
+1. [ ] Dificuldade em conseguir vagas                         19. Já teve carteira assinada ou está trabalhando com carteira
+2. [ ] Proibição de uso de álcool e/ou drogas                     assinada? (NÃO LER AS OPÇÕES)
+3. [ ] Proibição de sexo
+4. [ ] Banho obrigatório                                      1 [ ] Sim, trabalha com carteira assinada
+5. [ ] Horários                                               2 [ ] Sim, já trabalhou com carteira assinada
+6. [ ] Falta de liberdade/Suspensão/Regras rígidas            3 [ ] Não, nunca trabalhou com carteira assinada
+7. [ ] Não pode entrar com o(s) animal(is)
+8. [ ] Hostilidade interna/maus tratos/violência              20. Continuando as questões sobre trabalho, agora vou te
+9. [ ] Falta de acessibilidade
+10. [ ] Preconceito (racismo, trans/homofobia)                perguntar uma questão sobre a sua renda, mas seria
+11. [ ] Não poder ficar com cônjuge ou familiares
+12. [ ] Não conhece albergues ou abrigos                      importante você responder corretamente, para
+13. [ ] Não ter lugar para guardar meus equipamentos e
+                                                              conhecermos a realidade da população em situação de rua:
+    pertences de trabalho
+14. [ ] Falta de higiene nos albergues ou abrigos             Somando tudo o que ganha, incluindo benefícios, poderia
+15. [ ] Falta de segurança
+16. [ ] Outro. Qual? _________________________                me dizer qual a sua renda? (NÃO LER AS OPÇÕES E
+17. [ ] Não tenho dificuldade
+                                                              PREENCHER            APENAS              UMA              DAS
+14. Tem alguma profissão?
+1. [ ] Sim. Qual? ___________________                         ALTERNATIVAS)
+2. [ ] Não (Vá para a questão 17)
+                                                              1. Por dia: R$ ______ , 00
+15. Atualmente, está exercendo sua profissão?
+1. [ ] Sim (Vá para a questão 17)                             2. Por semana: R$ ______ , 00
+2. [ ] Não
+                                                              3. Por mês: R$ ______ , 00
+16. Se não, por quê? (NÃO LER AS OPÇÕES E
+    MARCAR APENAS UMA ALTERNATIVA)                            21. Você já fez algum curso técnico ou de formação
+                                                                  profissional (Artesanato, culinária, informática etc.)?
+1. [ ] Não tem documentos
+2. [ ] Não acha trabalho na sua profissão                     1. [ ] Sim. Qual? ________________ 2. [ ] Não
+3. [ ] Não gosta da sua profissão
+4. [ ] Está doente                                            22. Você teria interesse em fazer algum curso técnico ou de
+5. [ ] Não pode mais trabalhar
+6. [ ] Não tem endereço fixo                                  formação profissional? (LER AS OPÇÕES E
+7. [ ] Por causa da idade
+8. [ ] Por preconceito por estar na rua                       MARCAR COM X)
+9. [ ] Por ser egresso do sistema prisional
+10. [ ] Por ser PcD (Pessoa com deficiência)                  Opções                                        Tem
+11. [ ] Outro. Qual? __________________________
+                                                                                                            interesse
+17. O que você faz para sobreviver (atividade principal)?
+    (NÃO LER AS OPÇÕES E MARCAR APENAS UMA                    1) Artesanato, corte e costura
+    ALTERNATIVA)
+                                                              2) Atendimento ao público/Comércio
+1. [ ] Construção civil/pedreiro/pintor
+2. [ ] Lava/guarda carros/flanelinha                          3) Conserto ou manutenção de celular
+3. [ ] Carga e descarga
+4. [ ] Vendedor de rua (jornais, balas/doces, pano de prato)  4) Construção civil, pintura, elétrica,
+5. [ ] Catador de materiais recicláveis                       hidráulica, carpintaria, serralheria
+6. [ ] Distribui panfletos                                    5) Cozinha/Culinária
+7. [ ] Limpeza urbana/faxina
+8. [ ] Profissional do sexo                                   6) Cuidador(a) de idosos ou doentes
+9. [ ] Galpão de reciclagem
+10. [ ] Pede                                                  7) Cuidador infantil (Babá)
+11. [ ] Bico/Biscate
+12. [ ] Manutenção de jardins e pátios/Cortador de grama      8) Informática
+13. [ ] Faço arte/artesanato/música/dança/malabares
+14. [ ] Recebo benefícios                                     9) Limpeza em geral
+15. [ ] Outro. Qual? _________________________
+                                                              10) Organização/Decoração de eventos ou
+                                                              festas
+                                                              11) Serviços de beleza e estética (Manicure,
+                                                              Barbeiro/Cabeleireiro)
+                                                              12) Portaria ou segurança patrimonial
+
+                                                              13) Marcenaria ou montagem de móveis
+
+                                                              14) Outro. Qual? ____________________
+                                                              15) Não tem interesse
+
+                                                                                                                        4
+23. Qual turno você preferiria para realizar algum curso?   Agora vou te fazer algumas perguntas mais íntimas
+    (NÃO LER AS OPÇÕES E MARCAR APENAS UMA                 sobre família e sexualidade. Elas são importantes para
+    ALTERNATIVA)                                           conhecermos a realidade da população em situação de
+
+1. [ ] Manhã                                                                               rua.
+2. [ ] Tarde
+3. [ ] Noite                                               28. Quantos filhos você tem? ______
+4. [ ] Qualquer turno                                      [ ] Não tenho filhos (Vá para a questão 34)
+99. [ ] Não se aplica
+                                                           29. Algum deles nasceu depois que estava na rua?
+24. Quais as maiores dificuldades que você teria para
+    participar/concluir um curso técnico ou de formação    1. [ ] Sim              2. [ ] Não
+    profissional? (LER AS OPÇÕES E MARCAR ATÉ
+    TRÊS)                                                  30. Já teve filho retirado e/ou perdeu o poder familiar (guarda)
+
+1. [ ] Falta de documentos                                 pela situação de rua?
+2. [ ] Problema de saúde
+3. [ ] Cuidar de familiar ou amigo                         1. [ ] Sim              2. [ ] Não
+4. [ ] Falta de transporte
+5. [ ] Não ter onde deixar os meus pertences/animal        31. Com quem ficam os seus filhos com menos de 18 anos?
+6. [ ] Não tenho tempo disponível                              (NÃO LER AS OPÇÕES)
+7. [ ] Bolsa ou auxílio insuficiente/inexistente
+8. [ ] Horários dos cursos oferecidos                      1. [ ] Comigo
+9. [ ] Uso problemático de álcool e/ou drogas              2. [ ] Com a mãe (se o entrevistado for o pai)
+10. [ ] Outra dificuldade. Qual? _____________________     3. [ ] Com o pai (se a entrevistada for a mãe)
+11. [ ] Não tenho interesse e/ou não tenho dificuldade     4. [ ] Com os avós da criança
+                                                           5. [ ] Com outro parente
+25.Você faz alguma atividade artística, cultural e/ou      6. [ ] Com amiga/conhecida/vizinhos
+    esportiva?                                             7. [ ] Teve filho recolhido
+                                                           8. [ ] Foi adotado
+1. [ ] Sim. Qual? ___________________                      9. [ ] Sozinhos
+2. [ ] Não                                                 10. [ ] Não sabe
+                                                           11. [ ] Outro. Qual? _________________
+                                                           99. [ ] Não se aplica
+
+26. Você recebe algum desses benefícios? (LER AS           32. Os seus filhos ajudam na sua sobrevivência?
+    OPÇÕES)
+                                                           1. [ ] Sim  2. [ ] Não
+
+Benefícios                             1. 2.               33. Você ajuda no sustento dos seus filhos?
+                                      Sim Não
+                                                           1. [ ] Sim  2. [ ] Não
+1) Pensão/Aposentadoria
+
+2) Seguro desemprego                                       34. Tem ou teve companheiro(a) fixo(a)? (NÃO LER AS
+                                                               OPÇÕES)
+3) Bolsa Família
+                                                           1. [ ] Tem atualmente
+4) Estadia Solidária (Enchente)                            2. [ ] Já teve no passado
+                                                           3. [ ] Nunca teve
+5) Aluguel Social
+
+6) Aluguel Eventual                                        35. Qual a sua preferência em relação a sexo? (LER AS
+                                                               OPÇÕES)
+7) Benefício de Prestação Continuada
+(LOAS)                                                     1. [ ] Só com homens
+                                                           2. [ ] Só com mulheres
+8) Auxílio moradia                                         3. [ ] Com homens e/ou com mulheres
+                                                           4. [ ] Outro. Qual? _______________
+9) Vale transporte                                         5. [ ] Prefiro não responder
+
+10) Outro benefício. Qual? _____________________
+
+27. Você usa celular, para: (LER AS OPÇÕES E MARCAR
+    TODAS AS ALTERNATIVAS INDICADAS)
+
+1. [ ] Redes sociais (WhatsApp, Instagram etc.)
+2. [ ] E-mail
+3. [ ] Ter documentos digitais
+4. [ ] Aplicativo de conta bancária/PIX
+5. [ ] Fazer pesquisa na internet
+6. [ ] Outro uso. Qual? ______________
+7. [ ] Não tem celular
+
+                                                                                                                   5
+************************************************               43. Quais as maiores dificuldades de visitar/encontrar a
+  Questões a serem feitas somente para mulheres cis!               família?
+      (PULAR SE FOR UMA MULHER TRANS)
+                                                               (NÃO LER AS OPÇÕES E MARCAR ATÉ TRÊS)
+36. Com relação à saúde feminina, você costuma                 1. [ ] A família mora muito longe de POA
+    acessar/acessou gratuitamente: (LER AS OPÇÕES E            2. [ ] Não tem dinheiro para transporte
+    MARCAR TODAS AS ALTERNATIVAS                               3. [ ] Alcoolismo na família/Uso de outras drogas
+    INDICADAS)                                                 4. [ ] Condições desfavoráveis da moradia
+                                                               5. [ ] Porque está jurado (ameaçado de morte)
+1. [ ] Absorventes                                             6. [ ] Não sabe onde está sua família
+2. [ ] Remédio para cólicas                                    7. [ ] Não quer visitar os familiares
+3. [ ] Consultas com ginecologista                             8. [ ] Não tem uma boa relação com a família
+4. [ ] Exames ginecológicos (Mama e preventivo de câncer)      9. [ ] Perdeu contato com a família
+5. [ ] Métodos contraceptivos                                  10. [ ] Sente-se envergonhado pela sua situação
+6. [ ] Não acessa                                              11. [ ] Outro. Qual? ________________________
+
+37. Você já esteve grávida em situação de rua?                 44. Agora vou listar algumas substâncias, me diga, por favor,
+
+1. [ ] Sim                  2. [ ] Não                         se usa ou consome alguma delas e com que frequência:
+                                                               (LER AS OPÇÕES E MARCAR COM X AQUELAS
+38. Se sim, fez pré-natal?  2. [ ] Não                         QUE UTILIZA)
+1. [ ] Sim
+                                                               Substâncias                   Sim
+
+***********************************************                                          1.  2. 3. De Não
+                 CONTINUAR PARA TODOS
+                                                                                         Todo 1x por vez em
+
+                                                                                         dia semana quando
+
+39. Nas suas relações sexuais você utiliza preservativo?       1) Loló (benzina,
+
+1. [ ] Sim  2. [ ] Não      99. [ ] Não se aplica              gasolina, solvente, cola
+
+                                                               de sapateiro)
+
+40. Nas suas relações sexuais você têm algum cuidado para      2) Maconha (verde, pau
+    não ter filhos? (NÃO LER AS OPÇÕES)                        podre, beck, baseado)
+
+1. [ ] Sim, só preservativo (camisinha/preservativo feminino)  3) Bebida alcoólica
+2. [ ] Sim, pílula
+3. [ ] Sim, DIU, implante hormonal ou injeção                  (cachaça, cerveja,
+4. [ ] Sim, coito interrompido
+5. [ ] Sim, laqueadura/ligação das trompas                     uísque)
+6. [ ] Sim, vasectomia
+7. [ ] Sim, outro. Qual? __________________________            4) Crack (pedra, brita,
+8. [ ] Não toma cuidado
+99. [ ] Não se aplica                                          diaba)
+
+                                                               5) OX/Merla
+
+                                                               6) Cocaína (pó)
+
+                                                               7) Cigarro
+
+                                                               8) Heroína
+
+41. Você tem algum familiar/parente que vive na rua?           9) Ectasy
+
+1. [ ] Sim                  2. [ ] Não
+
+42. Você vê e/ou visita familiares com que frequência? (NÃO    10) Spice (K2,
+    LER AS OPÇÕES)                                             Maconha sintética,
+                                                               Droga Zumbi)
+1. [ ] Todos os dias
+2. [ ] 1 a 2 vezes por semana                                  11) Álcool
+3. [ ] 1 a 2 vezes por mês                                     medicinal/Álcool de
+4. [ ] 1 a 2 vezes por ano                                     posto
+5. [ ] 1 a 2 vezes a cada 5 anos
+6. [ ] 1 a 2 vezes a cada 10 anos                              12) Outra. Qual?
+7. [ ] Nunca                                                   ___________________
+8. [ ] Outra. Qual? _________________
+
+                                                                                                             6
+45. Agora vou listar algumas condições ou problemas de        47. Quando fica doente, o que faz em primeiro lugar?
+    saúde, me diga, por favor, se tem: (LER AS OPÇÕES E       (NÃO LER AS OPÇÕES E MARCAR APENAS UMA
+    MARCAR COM X SE TEM OU FAZ                                ALTERNATIVA)
+    TRATAMENTO)                                               1. [ ] Procura a Unidade Básica de Saúde (UBS/Postinho)
+                                                              2. [ ] Procura a Unidade de Pronto Atendimento (UPA)
+Condições/Problemas de saúde        1.  2. Faz                3. [ ] Procura o Hospital/Pronto Socorro
+1) Doenças de pele                                            4. [ ] Procura o Consultório na Rua
+                                    Sim tratamento            4. [ ] Procura pessoas de referência (família, amigos etc.)
+                                                              5. [ ] Procura abrigos
+2) IST (Infecção Sexualmente                                  6. [ ] Procura albergues
+Transmissível)                                                7. [ ] Procura o Centro POP
+                                                              8. [ ] Procura instituição religiosa
+3) HIV/AIDS                                                   9. [ ] Se automedica
+                                                              10. [ ] Usa remédios caseiros (chás, mel com limão, etc.)
+4) Doença ou transtorno mental                                11. [ ] Não faz nada/espera passar
+(nervos, ataque, convulsão, crise,                            12. [ ] Nunca ficou doente
+depressão)                                                    13. [ ] Outro. Qual? _________________________
+
+5) Dependência química ou de
+álcool
+
+6) Doenças respiratórias/Asma
+
+7) Tuberculose
+
+8) Diabetes                                                   48. Em relação a sua saúde mental, você: (LER AS OPÇÕES
+9) Hepatite                                                       E MARCAR TODAS AS ALTERNATIVAS
+                                                                  INDICADAS)
+10) Doença cardíaca (Sofre do
+coração)                                                      1. [ ] Tem dificuldades para dormir
+                                                              2. [ ] Já teve momentos que se sentiu sem esperanças
+11) Dores no corpo                                            3. [ ] Sente que está em sofrimento psíquico
+                                                              4. [ ] Sente que está fazendo uso problemático de álcool e
+12) Pressão alta                                              outras drogas
+                                                              5. [ ] Sente que não tem problemas em relação à saúde
+13) Nos dentes                                                mental
+14) Deficiência Física                                        6. [ ] Já procurou atendimento para saúde mental. Se não
+                                                              procurou, por quê? _______________________________
+15) Doença renal (Cálculo/Pedra)
+
+16) Problemas de visão (Fraco das
+vistas)
+
+17) Problemas de audição
+
+18) Varizes/Má circulação                                     49. Quais dos seguintes medicamentos está usando no
+                                                                  momento? (LER AS OPÇÕES E MARCAR CADA
+19) Neurodivergência (Autismo                                     RESPOSTA)
+e/ou TDAH)
+
+20) Outra. Qual? ___________________                          Medicamentos                               1. 2.
+                                                                                                        Sim Não
+
+46. Durante a sua vida, você já fez algum tipo de tratamento  1) Para o coração
+    para dependência química ou de álcool? (NÃO LER AS
+    OPÇÕES)                                                   2) Para pressão alta
+
+1. [ ] Sim, estou fazendo                                     3) Para HIV/AIDS
+2. [ ] Sim, mas não terminei
+3. [ ] Sim, conclui o tratamento                              4) Para IST (Infecção Sexualmente
+4. [ ] Nunca fiz                                              Transmissível)
+5. [ ] Nunca usei álcool/drogas
+                                                              5) Para tuberculose
+
+                                                              6) Para doença ou transtorno mental
+                                                              (nervos, ataque, convulsão, crise,
+                                                              depressão)
+
+                                                              7) Para transição de gênero hormonal
+                                                              (Estrogênio/Testosterona e bloqueadores)
+
+                                                              8) Outro. Especifique:
+                                                              _______________________________
+
+                                                                                                                 7
+50. Qual o principal motivo pelo qual veio parar na rua? (Caiu  53. De maneira geral, como a população de Porto Alegre trata
+    na rua?) (NÃO LER AS OPÇÕES E MARCAR ATÉ
+    TRÊS)                                                       as pessoas que vivem nas ruas? (LER CADA PAR DE
+
+1. [ ] Perda da moradia                                         ALTERNATIVAS E ANOTE UMA RESPOSTA
+2. [ ] Desemprego
+3. [ ] Problemas de saúde                                       PARA CADA UM)
+4. [ ] Separação/Decepção amorosa
+5. [ ] Uso de drogas/Alcoolismo (na família)                    53.1. 1. [ ] Com desconfiança 2. [ ] Sem desconfiança
+6. [ ] Uso de drogas/Alcoolismo (da pessoa)
+7. [ ] Porque a família está envolvida com o tráfico            53.2. 1. [ ] Com preconceito         2. [ ] Sem preconceito
+8. [ ] Conflitos e/ou Maus tratos na família (violência)
+9. [ ] Sofre ameaças/jurado na comunidade                       53.3. 1. [ ] Com indiferença         2. [ ] Sem indiferença
+10. [ ] Saída da FASE
+11. [ ] Saída do Sistema Penitenciário (Prisões)                53.4. 1. [ ] Com medo                2. [ ] Sem medo
+12. [ ] Saída de Hospitais Psiquiátricos
+13. [ ] Saída/Egresso de abrigo para crianças e adolescentes    53.5. 1. [ ] Com respeito            2. [ ] Sem respeito
+14. [ ] Rejeição da família pela orientação sexual/gênero
+15. [ ] Preferência/Opção própria                               53.6. 1. [ ] Com solidariedade 2. [ ] Sem solidariedade
+16. [ ] Não tem família/Não se sente bem na família
+17. [ ] Por causa da morte de algum familiar                    54. Em uma nota de ZERO (pior) a CINCO (melhor), como
+18. [ ] Expulsão de casa
+19. [ ] Pelos impactos da enchente                              você avalia a sua experiência com: (LER CADA
+20. [ ] Pelos impactos da pandemia                              PERGUNTA E MARCAR A NOTA)
+21. [ ] Dificuldades financeiras
+22. [ ] Outro. Qual? _________________________                                                               Não
+
+51. Com quem passa a maior parte do tempo na rua?                                                      Nota  conhece
+(NÃO LER AS OPÇÕES E MARCAR APENAS UMA                                                                       (Marcar
+ALTERNATIVA)
+1. [ ] Companheiro(a)                                                                                        X)
+2. [ ] Companheiro(a)/Filhos
+3. [ ] Filhos                                                   1) Família?
+4. [ ] Irmãos
+5. [ ] Pais                                                     2) Escola?
+6. [ ] Outros parentes (tios, avós, primos)
+7. [ ] Amigos                                                   3) Sua instituição religiosa?
+8. [ ] Companheiros de rua
+9. [ ] Sozinho                                                  4) Outras pessoas que estão na rua?
+10. [ ] Com Deus
+11. [ ] Animal                                                  5) Outros moradores de Porto Alegre?
+12. [ ] Outro. Qual?_________________________
+                                                                6) Brigada Militar?
+52. O que menos gosta na rua? (NÃO LER AS OPÇÕES E
+    MARCAR ATÉ TRÊS)                                            7) Polícia Civil?
+
+1. [ ] A vigilância de órgãos da segurança pública              8) Guarda Municipal?
+    (Brigada Militar/Polícia Civil/Guarda
+    Municipal/ROMU)                                              9) ROMU (Ronda Ostensiva
+                                                                Municipal)?
+2. [ ] A vigilância privada
+3. [ ] A discriminação por estar na rua                          10) Ministério Público?
+4. [ ] Condições climáticas (Chuva, frio e calor)
+5. [ ] As brigas                                                11) Defensoria Pública?
+6. [ ] Os roubos
+7. [ ] Medo/Insegurança/Violência                               12) Abrigos?
+8. [ ] Falta de comida/Fome
+9. [ ] Falta de trabalho                                        13) Albergues?
+10. [ ] Falta de banheiro/Lugar para tomar banho
+11. [ ] Não ter endereço fixo                                   14) Centro POP?
+12. [ ] Remoções e retirada de pertences
+13. [ ] Nada                                                    15) CRAS/CREAS?
+14. [ ] Outro. Qual? ___________________
+                                                                16) EPA (EMEF Porto Alegre)?
+
+                                                                17) Restaurante popular (Bandejão)?
+
+                                                                18) Consultório na Rua?
+
+                                                                 19) Equipes de abordagem social/Ação
+                                                                Rua?
+
+                                                                20) Serviço de Convivência e
+                                                                Fortalecimento de Vínculos (Ilê
+                                                                Mulher)?
+
+                                                                 21) Auxílios (Aluguel social/Aluguel
+                                                                eventual/Auxílio moradia)?
+
+                                                                 22) Pensões/pousadas?
+
+                                                                23) Postos de Saúde?
+
+                                                                24) Pronto Socorro?
+
+                                                                25) Hospital?
+
+                                                                26) Hospital Psiquiátrico?
+
+                                                                                                                          8
+55. Você já sofreu algumas dessas situações/violências?  57. Na rua tem medo principalmente de quê? (NÃO LER AS
+                                                             OPÇÕES E MARCAR APENAS UMA
+(LER CADA OPÇÃO E MARCAR COM X)                              ALTERNATIVA)
+
+                          Sim,    Sim,   Nunca           1. [ ] Da polícia
+                         uma ou  muitas                  2. [ ] Ser agredido(a)
+                         poucas  vezes                   3. [ ] Ser violentado(a) sexualmente
+                          vezes                          4. [ ] Ser morto/assassinado(a)
+                                                         5. [ ] Dormir e não acordar no outro dia
+1) Violência                                             6. [ ] Ser roubado(a)/assaltado(a)
+                                                         7. [ ] Outro. Qual? ___________________
+doméstica e                                              8. [ ] Nada.
+
+familiar                                                 58. Você já foi abordado ou detido pela polícia por estar em
+                                                             situação de rua? (NÃO LER AS OPÇÕES)
+2) Violência sexual
+                                                         1. [ ] Sim, uma vez
+3) Agressão física                                       2. [ ] Sim, mais de uma vez
+                                                         3. [ ] Nunca
+4) Roubo com arma
+    ou com violência                                     59. Você já foi impedido/barrado/expulso desses locais:
+                                                             (LER AS OPÇÕES E MARCAR COM X)
+5) Tentativa de                                                                                                      1. 2.
+    homicídio ou                                                                                                   Sim Não
+    feminicídio
+                                                          1) Local de atendimento em rede de saúde
+6) Homofobia
+                                                          2) Transporte coletivo
+7) Transfobia
+                                                          3) Shopping Center
+8) Racismo
+                                                          4) Estabelecimentos
+9) Violência policial                                     comerciais/Restaurantes
+                                                          5) Órgãos públicos (Correios, Prefeitura)
+10) Violência
+    institucional                                         6) Bancos
+    (serviços públicos,
+    hospitais etc.)                                       7) Lugares públicos (Praças, Paradas de
+                                                          ônibus)
+11) Retirada de                                           8) Outro. Qual?
+                                                          ____________________________________
+pertences
+                                                         60. Agora vou ler uma lista de organizações e gostaria que
+12) Remoções (do                                             me dissesse se conhece e participa de alguma: (LER AS
+                                                             OPÇÕES)
+lugar)                                                                                        1. Conhece? 2. Participa?
+
+13) Outra                                                  a) Jornal Boca de Rua
+
+situação/violência                                         b) MNPR (Movimento
+                                                               Nacional da População
+56. Quem praticou mais vezes essa violência? (NÃO LER          em Situação de Rua)
+                                                               /Coletivo PopRua
+    AS OPÇÕES E MARCAR ATÉ TRÊS)
+                                                           c) Amada Massa
+1. [ ] Familiares
+2. [ ] Companheiro(a)                                      d) Pastoral do Povo da
+3. [ ] Policiais civis                                         Rua
+4. [ ] Brigadianos
+5. [ ] Guarda Municipal                                    e) CIAMP- RUA (Comitê
+6. [ ] ROMU (Ronda Ostensiva Municipal)                        Intersetorial de
+7. [ ] Trabalhadores da limpeza urbana/Garis                   Acompanhamento e
+8. [ ] Funcionários dos serviços para população em             Monitoramento da
+                                                               Política Nacional para
+    situação de rua                                            a População em
+9. [ ] Segurança privada                                       Situação de Rua)
+10. [ ] Moradores das casas e apartamentos
+11. [ ] Traficantes                                        f) Outro. Qual?
+12. [ ] Outros grupos de rua                                   _________________
+13. [ ] Pessoas desconhecidas
+14. [ ] Outro. Qual? _______________________
+15. [ ] Nunca sofri violência
+
+                                                         9
+61. Votou na última eleição (2024)?     (NÃO LER AS           66. Você estava ou passou a viver em situação de rua quando
+OPÇÕES)                                                           ocorreu a enchente de maio de 2024 em Porto Alegre?
+1. [ ] Sim (Vá para a questão 62)
+2. [ ] Não                                                    1. [ ] Sim
+3. [ ] Não lembra                                             2. [ ] Não (Vá para a questão 68)
+
+61a. Se não votou, por quê? (NÃO LER AS OPÇÕES)               67. Se sim, como a enchente afetou a sua vida? (LER AS
+1. [ ] Não tinha os documentos                                    OPÇÕES E MARCAR AS ALTERNATIVAS
+2. [ ] Impedimento legal /judicial                                INDICADAS)
+3. [ ] Não quis votar
+                                                              1. [ ] Perdi a casa e tive que vir para a rua
+62. Você estava ou passou a viver em situação de rua durante  2. [ ] Tive que ir para casa de parentes/amigos
+    a pandemia da COVID-19 (2020/2023)?                       3. [ ] Fui para abrigo
+                                                              4. [ ] Me desloquei para outro território
+1. [ ] Sim                                                    5. [ ] Fiquei sem ter como ganhar dinheiro
+2. [ ] Não (Vá para a questão 64)                             6. [ ] Tive mais dificuldades de receber
+
+63. Se sim, como a pandemia afetou a sua vida? (LER AS            doações/alimentação
+    OPÇÕES E MARCAR AS ALTERNATIVAS                           7. [ ] Perdi meus pertences/animais
+    INDICADAS)                                                8. [ ] Fiquei doente
+                                                              9. [ ] Perdi contato e/ou vínculos com
+1. [ ] Dificuldades de receber doações/alimentação
+2. [ ] Restrição de circulação/abordagem policial mais            amigos/familiares/comunidade
+                                                              10. [ ] Não consegui usar abrigos/serviços públicos por ser
+    intensa
+3. [ ] Adoecimento por Covid-19                                   pessoa em situação de rua
+4. [ ] Piora da saúde mental                                  11. [ ] Não consegui receber os benefícios por ser pessoa
+5. [ ] Violência ou ameaça
+6. [ ] Dificuldade e/ou negação de atendimento de saúde           em situação de rua
+7. [ ] Perda dos vínculos com amigos e/ou familiares          12. [ ] Não afetou ou não foi atingido
+8. [ ] Não consegui acessar os locais para higiene pessoal    13. [ ] Outro. Qual? _____________
+9. [ ] Não tive como trabalhar ou ganhar dinheiro
+10. [ ] Não afetou                                            68. Recebeu algum benefício por conta da enchente?
+11. [ ] Outro. Qual? ___________                              1. [ ] Sim, qual? ___________________
+                                                              2. [ ] Não recebi
+64. Você teve COVID-19?
+1. [ ] Sim                                                    69. Se não, por quê? (NÃO LER AS OPÇÕES)
+2. [ ] Não                                                    1. [ ] Não sabia do benefício
+                                                              2. [ ] Não tinha os documentos
+65. Você se vacinou contra a COVID-19?                        3. [ ] Dificuldades de acesso (Internet/Sistema/Serviços)
+1. [ ] Sim                                                    4. [ ] Outro. Qual? ______________
+2. [ ] Não
+                                                              70. Baseado na sua experiência com os serviços/políticas para
+                                                                  população em situação de rua, você diria que a vida na rua
+                                                                  no último ano: (LER AS OPÇÕES)
+
+                                                              1. [ ] Melhorou
+                                                              2. [ ] Segue igual
+                                                              3. [ ] Piorou
+
+71. Tem mais alguma coisa que você gostaria de falar?
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+
+                                                                                                                                 Agradeça a entrevista!
+
+                                                              10
+PREENCHER APÓS A ENTREVISTA, RESPONDA AOS SEGUINTES QUESTIONAMENTOS:
+72. O entrevistado:
+1. [ ] Respondeu a entrevista
+2. [ ] Não respondeu a entrevista, pois estava desorientado (álcool, drogas, saúde mental)
+3. [ ] Não respondeu a entrevista, pois apresentava comportamento agressivo e/ou hostil ao entrevistador
+4. [ ] Negou-se a responder a entrevista
+5. [ ] Não completou a entrevista
+73. Caso tenha havido alguma intercorrência (interrupções, presença de outras pessoas, discussões e/ou dificuldades do
+
+    entrevistado), utilize esse espaço para expor:
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+________________________________________________________________________________________________________
+
+                                                                                                                                                            11
+
